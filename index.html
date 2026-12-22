@@ -5,9 +5,6 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>ระบบจองโต๊ะร้านอาหาร</title>
-
-  <script src="https://www.gstatic.com/dialogflow-console/fast/messenger/bootstrap.js?v=1"></script>
-
   <style>
     body {
       font-family: Arial, sans-serif;
@@ -15,19 +12,14 @@
       background: #f5f5f5;
       padding: 20px;
     }
-
-    df-messenger {
-      z-index: 999;
-      position: fixed;
-      bottom: 20px;
-      right: 20px;
-    }
   </style>
 </head>
-
 <body>
+
   <h2>ระบบจองโต๊ะร้านอาหาร</h2>
   <p>ยินดีต้อนรับค่ะ สามารถกดปุ่มแชตเพื่อจองโต๊ะได้เลย</p>
+
+  <script src="https://www.gstatic.com/dialogflow-console/fast/messenger/bootstrap.js?v=1"></script>
 
   <df-messenger
     intent="WELCOME"
